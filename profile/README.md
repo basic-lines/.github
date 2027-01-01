@@ -32,4 +32,4 @@ Write to us in a few lines, and we will suggest what fits it.
 
 <p align="center"><a href="mailto:info@blinesgroup.com">info@blinesgroup.com</a> &nbsp;·&nbsp; <a href="https://wa.me/962790185291">WhatsApp</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/company/blines_group_est/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/blinesgroup/">Instagram</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@blinesgroup">YouTube</a></p>
 
-<p align="center"><sub>All rights reserved © 2026 Basic Lines of Accounting Solutions</sub></p>
+<p align="center"><sub>All rights reserved © 2027 Basic Lines of Accounting Solutions</sub></p>
